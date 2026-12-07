@@ -69,7 +69,7 @@ fun AppRoot(vm: AppViewModel) {
         CompositionLocalProvider(LocalImageLoader provides vm.imageLoader, LocalCoverUrl provides vm::coverUrl) {
             Box(Modifier.fillMaxSize().background(TvColors.ground)) {
                 when (val core = vm.core) {
-                    CoreUi.Starting -> StatusMessage("正在启动茜茜和沐沐的抖音内核…", Modifier.align(Alignment.Center))
+                    CoreUi.Starting -> StatusMessage("正在启动MyDouyin 儿童模式版内核…", Modifier.align(Alignment.Center))
                     is CoreUi.Missing -> CoreProblem(
                         "这个安装包没有带内核（libmydouyin_core.so）",
                         "用 scripts/build-android-tv.sh 不带 --skip-core 重新打包后再装。\n${core.reason}",

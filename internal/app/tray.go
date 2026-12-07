@@ -208,7 +208,7 @@ func (a *app) hideToTray() {
 	tray.OnClick(a.showFromTray)
 	tray.OnRightClick(func() {
 		tray.SetMenu(mygo.NewMenu([]*mygo.MenuItem{
-			{Label: tl("打开 茜茜和沐沐的抖音"), Click: func(*mygo.MenuItem, *mygo.Window) { a.showFromTray() }},
+			{Label: tl("打开 MyDouyin 儿童模式版"), Click: func(*mygo.MenuItem, *mygo.Window) { a.showFromTray() }},
 			mygo.Separator(),
 			{Label: tl("退出"), Click: func(*mygo.MenuItem, *mygo.Window) { a.quit() }},
 		}))

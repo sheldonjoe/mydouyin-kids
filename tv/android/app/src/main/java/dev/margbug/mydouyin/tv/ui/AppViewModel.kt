@@ -1068,7 +1068,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun allowInstalls() {
-        if (!ApkInstall.openPermissionSettings(getApplication())) showToast("请在系统设置 → 安全里允许「茜茜和沐沐的抖音」安装未知应用")
+        if (!ApkInstall.openPermissionSettings(getApplication())) showToast("请在系统设置 → 安全里允许「MyDouyin 儿童模式版」安装未知应用")
     }
 
     /** Back from the system page that grants the install permission: carry on installing. */

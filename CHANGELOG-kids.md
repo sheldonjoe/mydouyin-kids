@@ -1,4 +1,4 @@
-# 变更日志 · 儿童绘本版
+# 变更日志 · MyDouyin 儿童模式版
 
 本文只记录本仓库相对上游 MyDouyin 的改动。上游自身的版本历史见
 [docs/upstream/README.md](docs/upstream/README.md) 与上游仓库的 CHANGELOG.md（已保留在本仓库根目录）。
@@ -47,7 +47,7 @@
 
 ### 变更 · 应用名
 
-- 应用名改为「茜茜和沐沐的抖音」（`tv/android/app/src/main/res/values/strings.xml`）。
+- 应用显示名改为「MyDouyin 儿童模式版」（`tv/android/app/src/main/res/values/strings.xml`）。
 
 ### 移除 · 非目标模式
 

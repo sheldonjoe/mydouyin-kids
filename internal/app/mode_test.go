@@ -653,7 +653,7 @@ func TestModeSettingsPage(t *testing.T) {
 	}
 }
 
-// The brand menu ends with 退出 茜茜和沐沐的抖音 (#261), under 分屏 or 退出分屏: the
+// The brand menu ends with 退出 MyDouyin 儿童模式版 (#261), under 分屏 or 退出分屏: the
 // frameless window has no close button, and it quits as the tray's 退出 does.
 func TestBrandMenuQuits(t *testing.T) {
 	t.Parallel()
@@ -668,11 +668,11 @@ func TestBrandMenuQuits(t *testing.T) {
 		}
 		tt.Frame()
 		above, _ := tt.Find(onOff(split, "退出分屏", "分屏"))
-		quit, ok := tt.Find("退出 茜茜和沐沐的抖音")
+		quit, ok := tt.Find("退出 MyDouyin 儿童模式版")
 		if !ok || quit.Y <= above.Y {
-			t.Fatalf("split %v: 退出 茜茜和沐沐的抖音 at %+v, under %+v? texts %q", split, quit, above, tt.Texts())
+			t.Fatalf("split %v: 退出 MyDouyin 儿童模式版 at %+v, under %+v? texts %q", split, quit, above, tt.Texts())
 		}
-		if err := tt.Click("退出 茜茜和沐沐的抖音"); err != nil {
+		if err := tt.Click("退出 MyDouyin 儿童模式版"); err != nil {
 			t.Fatal(err)
 		}
 		tt.Frame()

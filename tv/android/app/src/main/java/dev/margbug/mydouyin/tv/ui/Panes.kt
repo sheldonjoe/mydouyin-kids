@@ -493,7 +493,7 @@ private fun UpdateCard(vm: AppViewModel, u: UpdateUi, release: TvUpdate) {
                 )
             }
             is UpdateUi.Ready -> if (u.needsPermission) Text(
-                "系统还没允许「茜茜和沐沐的抖音」安装应用：在打开的设置页里允许「安装未知应用」，返回后会自动继续安装。",
+                "系统还没允许「MyDouyin 儿童模式版」安装应用：在打开的设置页里允许「安装未知应用」，返回后会自动继续安装。",
                 style = MaterialTheme.typography.bodySmall,
                 color = TvColors.textDim,
             )

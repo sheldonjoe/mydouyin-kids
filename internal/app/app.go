@@ -1601,7 +1601,7 @@ func (a *app) setPip(on bool) {
 		return
 	}
 	a.pip = mygo.NewWindow(mygo.WindowOptions{
-		Title:           tl("茜茜和沐沐的抖音 小窗"),
+		Title:           tl("MyDouyin 儿童模式版 小窗"),
 		Width:           480,
 		Height:          270,
 		MinWidth:        240,

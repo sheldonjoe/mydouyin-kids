@@ -130,7 +130,7 @@ var enText = map[string]string{
 	"弹幕最多 50 个字，现在 %d 个":     "Danmaku can be up to 50 characters; this one has %d",
 	"弹幕没发出去：%s":              "Danmaku wasn't sent: %s",
 	"弹幕已发送":                  "Danmaku sent",
-	"茜茜和沐沐的抖音 小窗":          "Qianqian & Mumu's Douyin mini player",
+	"MyDouyin 儿童模式版 小窗":          "MyDouyin Kids Edition mini player",
 	"不透明":                    "Opaque",
 	"透明度 %d%%":               "Opacity %d%%",
 	"已置顶窗口，%s 调透明度":          "Always on top is on; %s adjusts opacity",
@@ -1017,7 +1017,7 @@ var enText = map[string]string{
 	"把这里在播的挪到副栏":  "Move what's playing here to the side pane",
 	"退出分屏":        "Exit split view",
 	"副栏停止播放，只留主栏": "Stop side pane playback, keep only main pane",
-	"退出 茜茜和沐沐的抖音": "Quit Qianqian & Mumu's Douyin",
+	"退出 MyDouyin 儿童模式版": "Quit MyDouyin Kids Edition",
 	"关闭窗口并退出程序":   "Close the window and quit the app",
 	"%s·副":        "%s · Side",
 	"顺序和显示":       "Order and visibility",
@@ -1540,7 +1540,7 @@ var enText = map[string]string{
 	"自动暂停":   "Pause automatically",
 	"自动小窗播放": "Switch to mini player",
 	"这个键被别的程序占用了，换一个": "This key is taken by another app. Pick a different one.",
-	"打开 茜茜和沐沐的抖音": "Open Qianqian & Mumu's Douyin",
+	"打开 MyDouyin 儿童模式版": "Open MyDouyin Kids Edition",
 	"退出":          "Quit",
 	// tt_web.go
 	"TikTok 登录":                     "TikTok sign-in",
@@ -3652,5 +3652,5 @@ var enText = map[string]string{
 	"看 B 站动态，只显示关注的 UP 主":       "Bilibili dynamics, only UP masters you follow",
 	"已切换到 MyDouyin 绘本":           "Switched to MyDouyin storybook",
 	"已切换到 MyBili 动态":            "Switched to MyBili dynamics",
-	"茜茜和沐沐的抖音":                 "Qianqian & Mumu's Douyin",
+	"MyDouyin 儿童模式版":                 "MyDouyin Kids Edition",
 }

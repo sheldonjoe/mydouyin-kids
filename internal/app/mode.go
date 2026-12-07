@@ -22,7 +22,7 @@ import (
 
 // AppDisplayName 是给家长和孩子看到的软件名称，用于窗口标题、托盘、
 // 启动提示和设置页脚等处。界面切换仍按各模式显示 MyDouyin / MyBili。
-const AppDisplayName = "茜茜和沐沐的抖音"
+const AppDisplayName = "MyDouyin 儿童模式版"
 
 func appTitle() string { return AppDisplayName }
 
@@ -1091,7 +1091,7 @@ func (a *app) brandMenu(c *ui.Context, x float32) {
 			}
 		}
 		// 退出 (#261): the frameless window has no close button of its own.
-		if action("quit", iconLogout, "退出 茜茜和沐沐的抖音", "关闭窗口并退出程序", "") {
+		if action("quit", iconLogout, "退出 MyDouyin 儿童模式版", "关闭窗口并退出程序", "") {
 			a.brandMenuOpen = false
 			a.quit()
 		}
