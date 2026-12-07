@@ -1,0 +1,33 @@
+ref/
+*.mp4
+!testdata/silent.mp4
+build.noindex/
+.wrangler/
+.DS_Store
+/douyin
+
+# 构建产物
+build/
+.gradle/
+*.apk
+*.aab
+*.so
+*.exe
+*.dmg
+*.deb
+*.rpm
+*.run
+*.tar.gz
+
+# 安卓签名与本地配置（绝不入库）
+tv/android/keystore.properties
+tv/android/local.properties
+tv/android/signing/
+*.jks
+*.keystore
+
+# 运行时数据与凭证
+cookies.json
+*session*.json
+token*.json
+crash.log

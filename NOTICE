@@ -1,0 +1,43 @@
+茜茜和沐沐的抖音 · 儿童绘本版
+Copyright 2026 茜茜和沐沐的抖音（儿童绘本版）贡献者
+
+本作品基于 MyDouyin（https://github.com/margbug01/MyDouyin）
+Copyright 2026 margbug01 及 MyDouyin 贡献者
+以 Apache License 2.0 授权，许可全文见本仓库 LICENSE 文件。
+
+────────────────────────────────────────────────────────────
+依据 Apache License 2.0 第 4(b) 条「修改声明」（NOTICE）
+────────────────────────────────────────────────────────────
+
+修改基线：MyDouyin v0.2.94（mygo.json 中 version 字段为 0.2.94）
+
+本仓库对上游源码的修改范围如下：
+
+1. 新增文件
+   - internal/app/kidmode.go、internal/app/kidmode_test.go
+   - internal/core/kidmode.go、internal/core/kidmode_test.go
+
+2. 修改文件（功能相关）
+   - internal/core/mode_bili.go：儿童模式下频道裁剪（仅保留"动态""我的"），
+     Feed 层对"首页""热门""番剧""直播"返回 errNotFound。
+   - internal/core/mode_douyin.go：新增"收藏"频道；关注/推荐/搜索入口按作者白名单过滤；
+     白名单作者集合带 5 分钟缓存。
+   - internal/core/settings.go、internal/app/settings.go：新增 kidMode / kidPin / kidSource 设置项，
+     kidPin 仅存 SHA-256 摘要。
+   - internal/app/app.go、mode.go、orbit.go、ui.go、tray.go、shortcuts.go、bili_ui.go、
+     bili_state.go、platform.go、i18n_en.go：儿童模式下的导航裁剪、写操作拦截、文案与国际化适配。
+   - tv/android/app/src/main/java/dev/margbug/mydouyin/tv/ui/*.kt（Rail、AppRoot、Panes、
+     AppViewModel、KidPinDialog）与 core/Models.kt、core/NativeReverseBridge.kt：
+     安卓端极简导航、家长 PIN 弹窗、儿童模式下的入口隐藏与模式切换限制。
+   - tv/android/app/src/main/res/values/strings.xml：应用名改为"茜茜和沐沐的抖音"。
+   - main.go、go.sum：与上述改动配套的调整。
+
+3. 未修改部分
+   上游其余源码（含各平台客户端、签名、播放管线、弹幕、客厅伴侣、MyTV 引擎等）
+   保持原样，版权归原作者及贡献者所有。
+
+4. 发行与分发
+   本仓库不包含任何签名证书、密钥、密码、登录 Cookie 或用户数据；构建所需的签名材料
+   由使用者自备。上游 README 存档于 docs/upstream/README.md，仅作溯源之用。
+
+上游原始许可证与版权声明见 LICENSE；本文件不影响、也不替代该许可证。
