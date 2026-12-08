@@ -1212,9 +1212,9 @@ func (a *app) dock(c *ui.Context, h float32) {
 	}
 	var items []dockItem
 	if a.kidEnabled() {
-		// 儿童模式：侧栏只留绘本根页，历史/下载等入口一并隐藏。
+		// 儿童模式：侧栏只留关注根页，历史/下载等入口一并隐藏。
 		if p := a.kidLaunchRoot(); p != nil {
-			items = []dockItem{{key: "kid", icon: iconFollow, label: "绘本", page: p}}
+			items = []dockItem{{key: "kid", icon: iconFollow, label: "关注", page: p}}
 		}
 		a.dockKids(c, h, a.kidLaunchRoot())
 		return

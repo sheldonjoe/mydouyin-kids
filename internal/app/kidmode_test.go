@@ -14,7 +14,7 @@ func kidTestApp(t *testing.T) (*app, *ui.Tester) {
 	a.kid.pinHash = hashPIN("1234")
 	a.kid.source = kidCollect
 	a.kid.unlocked = true
-	a.kidRoot = stub("绘本", 1)
+	a.kidRoot = stub("关注", 1)
 	return a, tt
 }
 

@@ -56,7 +56,7 @@ PIN 规则：`normalizeKidPIN` 只保留数字并限制 4~6 位；`hashPIN` 输�
 
 桌面端（`internal/app/kidmode.go`）：
 
-- `dockKids`：侧栏仅「绘本 / 历史 / 下载列表 / 本地」。
+- `dockKids`：侧栏仅「关注 / 历史 / 下载列表 / 本地」。
 - `kidBrandMenu`：品牌菜单仅「切换 MY抖音 ⇄ MY哔哩」「家长设置」「退出」。
 - `kidBlockedAction`：白名单式放行——只有 `actPlayPause`、`actSeek*`、`actVolume*`、
   `actSpeed*`、`actAutoNext`、`actDanmaku`、`actRotate*`、`actResetRotation`、

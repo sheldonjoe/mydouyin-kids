@@ -3615,7 +3615,6 @@ var enText = map[string]string{
 	// 儿童绘本模式 (kids mode)
 	"儿童模式":                              "Kids mode",
 	"儿童绘本模式":                            "Kids mode",
-	"绘本":                                "Storybook",
 	"家长 PIN":                            "Parent PIN",
 	"PIN":                                "PIN",
 	"输入 PIN":                            "Enter PIN",
@@ -3648,9 +3647,9 @@ var enText = map[string]string{
 	// 儿童模式下的界面切换与软件名
 	"切换到 MyDouyin":                "Switch to MyDouyin",
 	"切换到 MyBili":                  "Switch to MyBili",
-	"看抖音绘本，只显示家长选好的视频":           "Douyin storybook, only videos your parent picked",
+	"看抖音关注，只显示家长选好的视频":           "Douyin follow feed, only videos your parent picked",
 	"看 B 站动态，只显示关注的 UP 主":       "Bilibili dynamics, only UP masters you follow",
-	"已切换到 MyDouyin 绘本":           "Switched to MyDouyin storybook",
+	"已切换到 MyDouyin 关注":           "Switched to MyDouyin follow feed",
 	"已切换到 MyBili 动态":            "Switched to MyBili dynamics",
 	"MyDouyin 儿童模式版":                 "MyDouyin Kids Edition",
 }

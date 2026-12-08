@@ -273,7 +273,7 @@ func (a *app) kidInit() {
 
 	// 收藏根页：收藏里的视频都是家长挑过的。
 	a.kidRoot = &page{
-		title:   "绘本",
+		title:   "关注",
 		grid:    true,
 		next:    a.kidWrapFeed(a.c.Collected(), false),
 		restart: func() dy.Pager[dy.Video] { return a.kidWrapFeed(a.c.Collected(), false) },
@@ -283,7 +283,7 @@ func (a *app) kidInit() {
 	// 默认数据源决定启动根页。
 	if a.kid.source == kidFollow && a.follow != nil {
 		a.kidRoot = a.follow
-		a.kidRoot.title = "绘本"
+		a.kidRoot.title = "关注"
 	}
 }
 
@@ -330,7 +330,7 @@ func (a *app) kidDisable() {
 }
 
 // kidRefreshRoot 把当前界面回到儿童模式的安全根页：
-// 抖音回绘本（白名单 feed），B 站回动态（只看关注 UP 主）。
+// 抖音回关注（白名单 feed），B 站回动态（只看关注 UP 主）。
 func (a *app) kidRefreshRoot() {
 	if !a.kidEnabled() {
 		return
@@ -357,7 +357,7 @@ func (a *app) kidSwitchMode(next appMode) {
 	a.kidRefreshRoot()
 	switch next {
 	case modeDouyin:
-		a.toast = "已切换到 MyDouyin 绘本"
+		a.toast = "已切换到 MyDouyin 关注"
 	case modeBili:
 		a.toast = "已切换到 MyBili 动态"
 	}
@@ -421,7 +421,7 @@ func (a *app) kidPinDialog(c *ui.Context) {
 	})
 }
 
-// dockKids 是儿童模式的侧栏：绘本 + 历史 + 下载列表 + 本地。
+// dockKids 是儿童模式的侧栏：关注 + 历史 + 下载列表 + 本地。
 // 搜索、评论、直播、其它模式都不出现；这些入口只从家长账号自己的数据读。
 func (a *app) dockKids(c *ui.Context, h float32, p *page) {
 	rows, divs := 0, 0
@@ -436,7 +436,7 @@ func (a *app) dockKids(c *ui.Context, h float32, p *page) {
 	dock, look := a.dockFrame(c, "kid-dock", h, rows, divs)
 	dock.Children(func() {
 		root := a.pages[0]
-		if p != nil && dockRow(c, "dock:kid", iconFollow, tl("绘本"), p == root, pal.strong, look, "") {
+		if p != nil && dockRow(c, "dock:kid", iconFollow, tl("关注"), p == root, pal.strong, look, "") {
 			if p != root {
 				a.root(p)
 			}
@@ -477,7 +477,7 @@ func (a *app) kidBrandMenu(c *ui.Context) {
 	other := kidOtherMode(a.mode)
 	switch other {
 	case modeDouyin:
-		item("kid-to-douyin", "切换到 MyDouyin", "看抖音绘本，只显示家长选好的视频", iconFollow, func() {
+		item("kid-to-douyin", "切换到 MyDouyin", "看抖音关注，只显示家长选好的视频", iconFollow, func() {
 			a.brandMenuOpen = false
 			a.kidSwitchMode(modeDouyin)
 		})
