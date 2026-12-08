@@ -32,11 +32,14 @@ Copyright 2026 margbug01 及 MyDouyin 贡献者
    - tv/android/app/src/main/res/values/strings.xml：应用显示名改为"MyDouyin 儿童模式版"。
    - main.go、go.sum：与上述改动配套的调整。
 
-3. 未修改部分
+3. 移除文件
+   - .github/workflows/（上游 CI 工作流，依赖其私有发布配置；issue / PR 模板保留）。
+
+4. 未修改部分
    上游其余源码（含各平台客户端、签名、播放管线、弹幕、客厅伴侣、MyTV 引擎等）
    保持原样，版权归原作者及贡献者所有。
 
-4. 发行与分发
+5. 发行与分发
    本仓库不包含任何签名证书、密钥、密码、登录 Cookie 或用户数据；构建所需的签名材料
    由使用者自备。上游 README 存档于 docs/upstream/README.md，仅作溯源之用。
 

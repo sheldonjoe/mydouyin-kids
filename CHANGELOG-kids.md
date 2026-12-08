@@ -45,6 +45,11 @@
 - 安卓电视 universal APK（arm64-v8a + armeabi-v7a，16 KB 页对齐）。
 - 安卓手机 arm64-v8a APK；同一应用运行时按设备自动切换电视/触屏布局。
 
+### 移除 · 上游 CI 工作流
+
+- `.github/workflows/`（issue 分诊与 PR 检查）依赖上游仓库的发布密钥与运行环境，
+  fork 场景用不到，已整体移除；issue 模板与 PR 模板保留。需要时可从上游仓库恢复。
+
 ### 变更 · 应用名
 
 - 应用显示名改为「MyDouyin 儿童模式版」（`tv/android/app/src/main/res/values/strings.xml`）。
